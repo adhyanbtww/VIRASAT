@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monuments and sacred places of northern India.">
+  <title>Explore Heritage | Virasat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html">
+      <strong>Virasat</strong>
+      <span>North Indian heritage</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="heritage.html" class="active" aria-current="page">Explore</a>
+      <a href="culture.html">Art &amp; Culture</a>
+      <a href="festivals.html">Festivals</a>
+      <a href="cuisine.html">Cuisine</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#feedback">Feedback</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-title">
+  <div class="wrap">
+    <h1>Explore heritage</h1>
+    <p>Monuments and sacred places from Delhi to the Himalayan valleys.</p>
+    <div class="banner"><img src="images/heritage-banner.jpg" alt="Glimpse to Idian heritage"></div>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Filter by region">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="delhi" aria-pressed="false">Delhi</button>
+      <button class="chip" data-filter="up" aria-pressed="false">Uttar Pradesh</button>
+      <button class="chip" data-filter="punjab" aria-pressed="false">Punjab and Haryana</button>
+      <button class="chip" data-filter="hills" aria-pressed="false">The hills</button>
+    </div>
+    <div class="site-grid">
+      <article class="site" data-region="delhi"><div class="media"><img src="images/red-fort.jpg" alt="Red Fort"></div><span class="place">Delhi</span><h3>Red Fort</h3><p>A Mughal fort built by Shah Jahan in the 17th century. Each Independence Day the Prime Minister addresses the nation from its ramparts.</p></article>
+      <article class="site" data-region="delhi"><div class="media"><img src="images/qutub-minar.jpg" alt="Qutub Minar"></div><span class="place">Delhi</span><h3>Qutub Minar</h3><p>A tall minaret of red sandstone, begun in the late 12th century and rising to about 73 metres, with carved bands of Arabic script.</p></article>
+      <article class="site" data-region="delhi"><div class="media"><img src="images/humayun-tomb.jpg" alt="Humayun's Tomb"></div><span class="place">Delhi</span><h3>Humayun's Tomb</h3><p>A 16th-century garden tomb whose symmetrical charbagh layout became a model for later Mughal architecture.</p></article>
+      <article class="site" data-region="up"><div class="media"><img src="images/taj-mahal.webp" alt="Taj Mahal, Agra"></div><span class="place">Uttar Pradesh</span><h3>Taj Mahal, Agra</h3><p>An ivory-white marble mausoleum commissioned by Shah Jahan for his wife Mumtaz Mahal in the 17th century.</p></article>
+      <article class="site" data-region="up"><div class="media"><img src="images/fatehpur-sikri.jpg" alt="Fatehpur Sikri"></div><span class="place">Uttar Pradesh</span><h3>Fatehpur Sikri</h3><p>Emperor Akbar's red sandstone capital from the late 16th century, left empty not long after it was built.</p></article>
+      <article class="site" data-region="up"><div class="media"><img src="images/varanasi-ghats.avif" alt="Varanasi ghats"></div><span class="place">Uttar Pradesh</span><h3>Varanasi ghats</h3><p>Stepped riverbanks along the Ganga where people bathe at dawn and gather for evening prayers.</p></article>
+      <article class="site" data-region="punjab"><div class="media"><img src="images/golden-temple.webp" alt="Golden Temple, Amritsar"></div><span class="place">Punjab</span><h3>Golden Temple, Amritsar</h3><p>Harmandir Sahib, the holiest gurdwara of Sikhism, sits in the middle of a sacred pool. Its kitchen serves free meals to all visitors.</p></article>
+      <article class="site" data-region="punjab"><div class="media"><img src="images/kurukshetra.jpg" alt="Kurukshetra"></div><span class="place">Haryana</span><h3>Kurukshetra</h3><p>A field linked in tradition with the Mahabharata and the teachings of the Bhagavad Gita.</p></article>
+      <article class="site" data-region="hills"><div class="media"><img src="images/shalimar-bagh.jpg" alt="Shalimar Bagh, Srinagar"></div><span class="place">Jammu &amp; Kashmir</span><h3>Shalimar Bagh, Srinagar</h3><p>A terraced Mughal garden from the 17th century, laid out with channels, fountains and chinar trees.</p></article>
+      <article class="site" data-region="hills"><div class="media"><img src="images/hemis-monastery.jpeg" alt="Hemis Monastery"></div><span class="place">Ladakh</span><h3>Hemis Monastery</h3><p>One of Ladakh's best known Buddhist monasteries, famous for its annual festival of masked dances.</p></article>
+      <article class="site" data-region="hills"><div class="media"><img src="images/hadimba-temple.jpg" alt="Hadimba Temple, Manali"></div><span class="place">Himachal Pradesh</span><h3>Hadimba Temple, Manali</h3><p>A wooden temple of the 16th century, tucked inside a cedar forest and topped with layered pagoda-style roofs.</p></article>
+      <article class="site" data-region="hills"><div class="media"><img src="images/har-ki-pauri.jpg" alt="Har ki Pauri, Haridwar"></div><span class="place">Uttarakhand</span><h3>Har ki Pauri, Haridwar</h3><p>A ghat on the Ganga where thousands gather each evening for the lamp-lit aarti.</p></article>
+    </div>
+    <p class="note">Facts here are summarised from general references; check dates and details against an authoritative source such as UNESCO or the Archaeological Survey of India before you cite them.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">Virasat</span>
+        <p>A student website about the monuments, arts, festivals and food of northern India.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="heritage.html">Monuments</a></li>
+          <li><a href="culture.html">Art &amp; Culture</a></li>
+          <li><a href="festivals.html">Festivals</a></li>
+          <li><a href="cuisine.html">Cuisine</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#regions">Regions</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="index.html#feedback">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-base">&copy; <span id="year">2026</span> Virasat. Made as a Web Designing capstone project (SDG 11). This site spreads awareness; it does not conserve any heritage site.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
